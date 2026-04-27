@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+    --color-primary: #0E6478;
+    --color-secondary: #fff;
+    --color-secondary-dark: #1F1F1F;
+}
+
+/* React Flow Control Buttons Override */
+.react-flow__controls {
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.6) !important;
+    border: 1px solid rgba(255, 255, 255, 0.2) !important;
+    border-radius: 0.5rem !important;
+    overflow: hidden !important;
+    background-color: #1f2937 !important;
+}
+
+.react-flow__controls-button {
+    background-color: #1f2937 !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1) !important;
+    fill: #e5e7eb !important;
+    transition: background-color 0.2s, fill 0.2s !important;
+    width: 32px !important;
+    height: 32px !important;
+    padding: 6px !important;
+}
+
+.react-flow__controls-button:hover {
+    background-color: #374151 !important;
+    fill: #60a5fa !important;
+}
+
+.react-flow__controls-button:last-child {
+    border-bottom: none !important;
+}
